@@ -1,0 +1,36 @@
+# Python & Data Wrangling
+
+## Project Overview
+This project focuses on data cleaning, manipulation and visualization using Python. The main objective is to process raw datasets, handle missing values, perform data transformations and visualize meaningful information.
+
+## Tools and Technologies
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Key Activities
+1. Understanding Python basics, data structures and functions.
+2. Reading and analysing CSV files using Pandas.
+3. Handling missing values and cleaning messy datasets.
+4. Filtering rows and selecting required data.
+5. Merging datasets using Pandas.
+6. Creating new columns and performing data transformations.
+7. Visualizing data using Matplotlib and Seaborn.
+
+## Project Workflow
+1. Data Collection
+2. Data Understanding
+3. Data Cleaning
+4. Data Manipulation
+5. Data Visualization
+6. Result Analysis
+
+## Expected Outcome
+The project demonstrates practical knowledge of Python programming and data wrangling techniques to transform raw datasets into clean, structured and meaningful information.
+
+## Project Status
+In Progress
+
+**Project Focus:** Data Cleaning, Manipulation and Visualization Using Python.
